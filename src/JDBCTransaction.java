@@ -30,7 +30,7 @@ public class JDBCTransaction {
 					
 					int creditRows = credit.executeUpdate();
 					
-					if(debitRows == 1 && creditRows ==1) {
+					if(debitRows == 1 && creditRows == 1) {
 						
 						con.commit();
 						System.out.println("Transaction Successful!");
